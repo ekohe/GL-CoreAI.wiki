@@ -1,5 +1,7 @@
 Welcome to the GL-CoreAI wiki!
 
+![GL CoreAI](https://raw.githubusercontent.com/ekohe/GL-CoreAI/refs/heads/main/src/assets/icons/logo-brand.png)
+
 ## What's GL-CoreAI
 
 GL-CoreAI is an AI-powered Chrome extension designed to simplify workflows in GitLab. It generates concise summaries of GitLab issues, making onboarding easier by allowing users to quickly understand complex issues without navigating long histories.
