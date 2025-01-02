@@ -17,4 +17,4 @@ GL-CoreAI is an AI-powered Chrome extension designed to simplify workflows in Gi
 ## Contacts
 
 - [Encore's GitHub](https://github.com/encoreshao)
-- [Email Address](encore@ekohe.com)
+- [encore@ekohe.com](encore@ekohe.com)
